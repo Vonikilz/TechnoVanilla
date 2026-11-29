@@ -1,0 +1,76 @@
+{
+  "combo_hud_style": "DOTS",
+  "show_attack_zones": false,
+  "tutorials": {
+    "hints": true,
+    "seen": [],
+    "hints_shown": [
+      "dagger",
+      "sickle",
+      "sai",
+      "rapier",
+      "chakram",
+      "katana",
+      "broadsword",
+      "battleaxe",
+      "hammer",
+      "claymore",
+      "glaive",
+      "spear",
+      "scythe"
+    ]
+  },
+  "hud": {
+    "combo": {
+      "show": true,
+      "x": 0.5,
+      "y": 0.57
+    }
+  },
+  "tooltip": {
+    "hands": {
+      "placement": "ABOVE_STATS",
+      "color": "DARK_GRAY"
+    },
+    "reach": {
+      "placement": "STATS",
+      "color": "DARK_GREEN"
+    },
+    "damage": {
+      "placement": "STATS",
+      "color": "DARK_GREEN"
+    },
+    "speed": {
+      "placement": "STATS",
+      "color": "DARK_GREEN"
+    },
+    "armor_penetration": {
+      "placement": "STATS",
+      "color": "DARK_GREEN"
+    },
+    "sweep": {
+      "placement": "HIDDEN",
+      "color": "DARK_GREEN"
+    },
+    "projectile_speed": {
+      "placement": "HIDDEN",
+      "color": "DARK_GREEN"
+    },
+    "shield_disabling": {
+      "placement": "HIDDEN",
+      "color": "DARK_GREEN"
+    },
+    "effects": {
+      "placement": "DETAILS",
+      "color": "BLUE"
+    },
+    "ability": {
+      "placement": "DETAILS",
+      "color": "GOLD"
+    },
+    "combo": {
+      "placement": "DETAILS",
+      "color": "YELLOW"
+    }
+  }
+}

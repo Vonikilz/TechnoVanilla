@@ -23,7 +23,7 @@ craftingTable.addShapedMirrored("awakening_altar", MirrorAxis.DIAGONAL,<item:mys
 //Пиедистал наполнения
 craftingTable.removeByName("mysticalagriculture:infusion_pedestal");
 craftingTable.addShapedMirrored("infusion_pedestal", MirrorAxis.DIAGONAL,<item:mysticalagriculture:infusion_pedestal>, [
-    [<item:l2complements:totemic_gold_ingot>, <item:minecraft:red_wool>, <item:l2complements:totemic_gold_ingot>],
+    [<item:l2complements:totemic_gold_nugget>, <item:minecraft:red_wool>, <item:l2complements:totemic_gold_nugget>],
    [<item:minecraft:air>, <item:minecraft:stone>, <item:minecraft:air>],
    [<item:minecraft:air>, <item:minecraft:stone>, <item:minecraft:air>]
 ]);

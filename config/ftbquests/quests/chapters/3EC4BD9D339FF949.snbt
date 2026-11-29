@@ -1,12 +1,13 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "3EC4BD9D339FF949"
+	filename: "3ec4bd9d339ff949"
 	group: "22A55EF50C26B34E"
 	icon: {
 		id: "minecraft:enchanted_golden_apple"
 	}
 	id: "3EC4BD9D339FF949"
+	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -95,8 +96,8 @@
 				id: "21974121B2E91125"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -3.0d
+			y: 2.25d
 		}
 		{
 			hide_details_until_startable: true
@@ -158,10 +159,10 @@
 				id: "70F2BC07B8BAEF62"
 				stat: "minecraft:play_time"
 				type: "stat"
-				value: 2500000
+				value: 5000000
 			}]
 			x: 0.0d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3D017B34DAB91F26"]
@@ -212,7 +213,7 @@
 				value: 1000000000000L
 			}]
 			x: -1.5d
-			y: 3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -268,7 +269,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["48388EEDF6BBBF77"]
 			hide_until_deps_complete: true
 			id: "09B23E51EFED52BF"
 			rewards: [{
@@ -282,7 +282,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:redemption_ring" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -1.5d
 			y: 3.0d
 		}
 		{
@@ -302,7 +302,7 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: 0.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["07FA368632D7C5B6"]
@@ -320,6 +320,7 @@
 					id: "oritech:black_hole_block"
 				}
 				id: "49AA2F13729D2780"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "oritech:black_hole_block"
@@ -351,9 +352,16 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: 4.5d
+			y: 0.0d
 		}
 		{
+			dependencies: [
+				"67629B6A00429C6E"
+				"49558261BCD9B256"
+				"332FE679CAF09C6A"
+				"18C76234FA40D654"
+			]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "enigmaticlegacyplus:creation_heart"
 			}
@@ -366,6 +374,7 @@
 				}
 				type: "item"
 			}]
+			shape: "heart"
 			tasks: [{
 				consume_items: true
 				count: 2L
@@ -373,8 +382,73 @@
 				item: { components: { "ftbfiltersystem:filter": "or(item(create:creative_motor)item(create:handheld_worldshaper)item(create_connected:creative_fluid_vessel)item(nautec:creative_power_source)item(create:creative_fluid_tank)item(create:creative_crate)item(oritech:creative_storage_block)item(oritech:creative_tank_block)item(ae2:creative_storage_cell)item(ae2:creative_energy_cell)item(create_sa:creative_filling_tank)item(createaddition:creative_energy)item(simulated:creative_physics_staff)item(create:creative_fluid_tank)item(sophisticatedbackpacks:infinity_upgrade)item(mekanism:creative_fluid_tank)item(mekanism:creative_bin)item(mekanism:creative_energy_cube)item(l2archery:void_bow))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: 4.5d
+			x: 3.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["29CE47AD8D7E2429"]
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"ftbquests:icon": "stellaris:textures/environment/solar_system/jupiter.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1CA1D0EEE7DF2290"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18DA39BC88F60E4B"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			shape: "octagon"
+			tasks: [{
+				dimension: "stellaris:jupiter"
+				icon: {
+					components: {
+						"ftbquests:icon": "stellaris:textures/environment/solar_system/jupiter.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "53C53A5F4E43944D"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1C66244534C37995"]
+			icon: {
+				id: "draconicevolution:reactor_core"
+			}
+			id: "6EE849664EA546A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E4A701280732A6F"
+				table_id: 8219706238716003891L
+				type: "random"
+			}]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "59D52F7E9EAB9897"
+					item: { count: 1, id: "draconicevolution:reactor_core" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3375BC429C78C356"
+					item: { count: 1, id: "draconicevolution:reactor_stabilizer" }
+					type: "item"
+				}
+				{
+					id: "7255612EE0C58658"
+					item: { count: 1, id: "draconicevolution:reactor_injector" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
 		}
 	]
 }

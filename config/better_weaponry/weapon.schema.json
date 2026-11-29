@@ -1,0 +1,826 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Файл оружия Better Weaponry",
+  "type": "object",
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "title": "Версия формата",
+      "description": "Версия формата файла. Оставьте 1.\nДиапазон: от 1 до 1 · По умолчанию: 1",
+      "default": 1
+    },
+    "two_handed": {
+      "type": "boolean",
+      "title": "Двуручное оружие",
+      "description": "true: пока оружие в основной руке, вторая рука скрыта и не используется, а оружие нельзя совмещать с оружием во второй руке.\nПо умолчанию: false",
+      "default": false
+    },
+    "dual_wielded": {
+      "type": "boolean",
+      "title": "Парное оружие",
+      "description": "true: это оружие можно использовать с другим парным оружием во второй руке (удары чередуются между руками, атаки быстрее). Опция нужна обоим оружиям. Не учитывается, если оружие двуручное.\nПо умолчанию: false",
+      "default": false
+    },
+    "attack_speed": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 20.0,
+      "title": "Скорость атаки",
+      "description": "Количество ударов в секунду при полной силе (ванильный меч: 1.6). Выше 2 часть ударов по одной цели теряется из-за её времени неуязвимости.\nДиапазон: от 0.1 до 20 · По умолчанию: 1.6",
+      "default": 1.6
+    },
+    "attack_reach": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 64.0,
+      "title": "Дальность атаки",
+      "description": "Расстояние в блоках, на котором можно ударить существо (в ванилле: 3).\nДиапазон: от 0.5 до 64 · По умолчанию: 3",
+      "default": 3.0
+    },
+    "base_damage": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1024.0,
+      "title": "Базовый урон",
+      "description": "Урон деревянной версии, как в её описании. Каждый материал умножает его на свой коэффициент (камень ×1.25, железо ×1.5, алмаз ×1.75, незерит ×2, золото ×1) с округлением до половины единицы.\nДиапазон: от 0 до 1024 · По умолчанию: 4",
+      "default": 4.0
+    },
+    "material_damage": {
+      "type": "object",
+      "properties": {
+        "wooden": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "stone": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "iron": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "golden": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "diamond": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "netherite": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "steel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "bronze": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "silver": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "lead": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "nickel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "aluminum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "electrum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "constantan": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "osmium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "refined_obsidian": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "refined_glowstone": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "invar": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "signalum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "lumium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "enderium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "brass": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "andesite_alloy": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "manasteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "elementium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "terrasteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "ironwood": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "steeleaf": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "knightmetal": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "fiery": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "certus_quartz": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "fluix": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "zanite": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "gravitite": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "warden": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "dragonbone": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "fire_dragonsteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "ice_dragonsteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "lightning_dragonsteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "cobalt": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "manyullyn": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "allthemodium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "vibranium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "unobtainium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "ignitium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "cursium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "cloggrum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "froststeel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "utherium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "forgotten": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        }
+      },
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1024.0
+      },
+      "title": "Урон по материалам",
+      "description": "Задаёт урон отдельных материалов, например { \"golden\": 6 }. Остальные материалы используют base_damage × свой коэффициент.\nДиапазон: от 0 до 1024"
+    },
+    "armor_penetration": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "title": "Пробитие брони",
+      "description": "Доля брони цели в %, которую игнорируют удары этого оружия (0 = броня работает как обычно, 100 = броня игнорируется). Только удары в ближнем бою. Показывается в описании, если больше 0.\nДиапазон: от 0 до 100 · По умолчанию: 0",
+      "default": 0.0
+    },
+    "disables_shield": {
+      "type": "boolean",
+      "title": "Отключает щиты",
+      "description": "true: как топор, удар по поднятому щиту отключает его на 5 секунд.\nПо умолчанию: false",
+      "default": false
+    },
+    "on_hit_effects": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "properties": {
+          "effect": {
+            "type": "string",
+            "examples": [
+              "minecraft:absorption",
+              "enigmaticlegacyplus:abyss_corruption",
+              "curseofpandora:abyssal_protection",
+              "undead_revamp2:aciddecay",
+              "runiclib:adrenaline",
+              "undead_revamp2:animationtest",
+              "l2hostility:antibuild",
+              "undead_revamp2:antiflyinh",
+              "l2complements:armor_corrosion",
+              "minecraft:bad_omen",
+              "runiclib:berserk",
+              "enigmaticlegacyplus:blazing_might",
+              "l2complements:bleed",
+              "better_weaponry:bleeding",
+              "runiclib:bleeding",
+              "minecraft:blindness",
+              "enigmaticlegacyplus:blood_chalice",
+              "runiclib:blood_clot",
+              "undead_revamp2:bomberexploding",
+              "undead_revamp2:bombticking",
+              "runiclib:brimstone_vision",
+              "undead_revamp2:brisk",
+              "undead_revamp2:brokentank",
+              "runiclib:burning_thorns",
+              "dungeonsdelight:burrow_gut",
+              "runiclib:caffeinated",
+              "runiclib:caffeine_crash",
+              "fdbosses:chesed_darken",
+              "fdbosses:chesed_energized",
+              "fdbosses:chesed_gaze",
+              "royalvariations:chosen_victim",
+              "runiclib:chronos",
+              "l2complements:cleanse",
+              "farmersdelight:comfort",
+              "minecraft:conduit_power",
+              "runiclib:confusion",
+              "fdbosses:coward",
+              "runiclib:creative_shock",
+              "l2complements:curse",
+              "undead_revamp2:curseofphamore",
+              "minecraft:darkness",
+              "royalvariations:dazed",
+              "undead_revamp2:debuffresistance",
+              "dungeonsdelight:decisive",
+              "minecraft:dolphins_grace",
+              "undead_revamp2:dungeonbuff",
+              "l2complements:emerald_splash",
+              "curseofpandora:evil_spirit_awakening",
+              "curseofpandora:evil_spirit_walk",
+              "undead_revamp2:explosivehand",
+              "dungeonsdelight:exudation",
+              "l2archery:fast_pulling",
+              "dungeonsdelight:feral_bite",
+              "minecraft:fire_resistance",
+              "supplementaries:flammable",
+              "undead_revamp2:flyingsppedup",
+              "stellaris:fogging",
+              "l2complements:frost",
+              "undead_revamp2:fulmination",
+              "minecraft:glowing",
+              "undead_revamp2:gooed",
+              "l2hostility:gravity",
+              "minecraft:haste",
+              "minecraft:health_boost",
+              "runiclib:heartbreak",
+              "royalvariations:heaviness_of_the_end",
+              "minecraft:hero_of_the_village",
+              "undead_revamp2:hoardmane",
+              "undead_revamp2:honeysplat",
+              "minecraft:hunger",
+              "enigmaticlegacyplus:ichor_corrosion",
+              "enigmaticlegacyplus:ichor_curse",
+              "l2complements:incarceration",
+              "minecraft:infested",
+              "upgrade_aquatic:insomnia",
+              "minecraft:instant_damage",
+              "minecraft:instant_health",
+              "minecraft:invisibility",
+              "minecraft:jump_boost",
+              "fdbosses:knight",
+              "royalvariations:knightly_fortitude",
+              "runiclib:lava_walking",
+              "runiclib:lesser_strength",
+              "runiclib:lesser_weakness",
+              "minecraft:levitation",
+              "minecraft:luck",
+              "royalvariations:marked",
+              "minecraft:mining_fatigue",
+              "enigmaticlegacyplus:molten_heart",
+              "undead_revamp2:moonflowersscent",
+              "l2hostility:moonwalk",
+              "minecraft:nausea",
+              "minecraft:night_vision",
+              "xaerominimap:no_cave_maps",
+              "xaeroworldmap:no_cave_maps",
+              "xaerominimap:no_cave_maps_harmful",
+              "xaeroworldmap:no_cave_maps_harmful",
+              "xaerominimap:no_entity_radar",
+              "xaerominimap:no_entity_radar_harmful",
+              "xaerominimap:no_minimap",
+              "xaerominimap:no_minimap_harmful",
+              "xaerominimap:no_waypoints",
+              "xaerominimap:no_waypoints_harmful",
+              "xaeroworldmap:no_world_map",
+              "xaeroworldmap:no_world_map_harmful",
+              "farmersdelight:nourishment",
+              "minecraft:oozing",
+              "supplementaries:overencumbered",
+              "runiclib:perception",
+              "mythsandlegends:petrified",
+              "endersdelight:phasing",
+              "enigmaticlegacyplus:poison",
+              "minecraft:poison",
+              "dungeonsdelight:pouncing",
+              "royalvariations:pressing_gaze",
+              "curseofpandora:prudence",
+              "enigmaticlegacyplus:pure_resistance",
+              "dungeonsdelight:putrid_scent",
+              "runiclib:pyromaniac",
+              "stellaris:radioactive",
+              "minecraft:raid_omen",
+              "dungeonsdelight:ravenous_rush",
+              "undead_revamp2:reekofmagic",
+              "minecraft:regeneration",
+              "upgrade_aquatic:repellence",
+              "minecraft:resistance",
+              "upgrade_aquatic:restfulness",
+              "runiclib:retaliation",
+              "dungeonsdelight:rotgut",
+              "royalvariations:royal_blessing",
+              "stellaris:sandstorm",
+              "minecraft:saturation",
+              "deeperdarker:sculk_affinity",
+              "deeperdarker:sculk_omen",
+              "dungeonsdelight:serrated",
+              "curseofpandora:shadow",
+              "runiclib:shatterspleen",
+              "fdbosses:shocked",
+              "createaddition:shocking",
+              "bountifulbaubles:sinful",
+              "fdbosses:sinner",
+              "undead_revamp2:sleepwalking",
+              "minecraft:slow_falling",
+              "minecraft:slowness",
+              "l2complements:soul_burning",
+              "minecraft:speed",
+              "mythsandlegends:spirit_suppression",
+              "l2archery:sprinting_archer",
+              "enigmaticlegacyplus:starlight_blessing",
+              "minecraft:strength",
+              "dungeonsdelight:swift_step",
+              "undead_revamp2:tankleak",
+              "runiclib:tempus",
+              "dungeonsdelight:tenacity",
+              "curseofpandora:terror_token",
+              "curseofpandora:terror_token_pre",
+              "curseofpandora:terrorized",
+              "royalvariations:time_bomb",
+              "undead_revamp2:toxicfumes",
+              "runiclib:trail_blazing",
+              "royalvariations:trapped",
+              "runiclib:traversal",
+              "minecraft:trial_omen",
+              "undead_revamp2:trypanosomiasis",
+              "royalvariations:undead_rush",
+              "undead_revamp2:undeadstuns",
+              "minecraft:unluck",
+              "runiclib:venom",
+              "upgrade_aquatic:vibing",
+              "enigmaticlegacyplus:violence_curse",
+              "dungeonsdelight:voracity",
+              "minecraft:water_breathing",
+              "runiclib:water_walking",
+              "minecraft:weakness",
+              "minecraft:weaving",
+              "minecraft:wind_charged",
+              "minecraft:wither",
+              "undead_revamp2:witherflame"
+            ],
+            "title": "Эффект",
+            "description": "ID эффекта, например minecraft:slowness (замедление), minecraft:weakness (слабость) или minecraft:poison (отравление).\nОбязательно · Примеры: minecraft:slowness, minecraft:weakness, minecraft:poison, minecraft:wither"
+          },
+          "duration_seconds": {
+            "type": "number",
+            "minimum": 0.05,
+            "maximum": 3600.0,
+            "title": "Длительность",
+            "description": "Длительность эффекта в секундах.\nДиапазон: от 0.05 до 3600 · По умолчанию: 2",
+            "default": 2.0
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1.0,
+            "maximum": 255.0,
+            "title": "Уровень",
+            "description": "Уровень эффекта (1 = Замедление I, 2 = Замедление II...).\nДиапазон: от 1 до 255 · По умолчанию: 1",
+            "default": 1
+          },
+          "chance": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 100.0,
+            "title": "Шанс",
+            "description": "Шанс наложить эффект при каждом ударе, в % (100 = всегда).\nДиапазон: от 0 до 100 · По умолчанию: 100",
+            "default": 100.0
+          }
+        },
+        "required": [
+          "effect"
+        ],
+        "patternProperties": {
+          "^_": {}
+        },
+        "additionalProperties": false
+      },
+      "title": "Эффекты при ударе",
+      "description": "Эффекты, которые получает поражённая цель, например замедление. Список объектов: [ { \"effect\": \"minecraft:slowness\", \"duration_seconds\": 2 } ].\nНе более 8 элементов"
+    },
+    "sweep": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "title": "Включён",
+          "description": "false: это оружие никогда не наносит разящий удар (колющее оружие).\nПо умолчанию: true",
+          "default": true
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 8.0,
+          "title": "Радиус",
+          "description": "Размер зоны вокруг цели в блоках (ванильный меч: 1). Всё равно ограничен дальностью атаки.\nДиапазон: от 0 до 8 · По умолчанию: 1",
+          "default": 1.0
+        },
+        "damage_ratio": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Урон",
+          "description": "Урон разящего удара в % от урона оружия (0 = 1 единица урона, как у ванильного меча без «Разящего клинка»). Складывается с «Разящим клинком».\nДиапазон: от 0 до 100 · По умолчанию: 0",
+          "default": 0.0
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Разящий удар",
+      "description": "Разящий удар, который также задевает врагов вокруг цели (полностью заряженный удар, на земле, без бега)."
+    },
+    "ability": {
+      "type": "string",
+      "enum": [
+        "none",
+        "parry",
+        "dash"
+      ],
+      "title": "Способность (правый клик)",
+      "description": "Что делает правый клик с этим оружием в ведущей руке: \"parry\" (удерживать, чтобы блокировать часть урона, как мечи в Minecraft 1.8), \"dash\" (быстрый рывок) или \"none\" (правый клик работает как обычно).\nЗначения: none, parry, dash · По умолчанию: none",
+      "default": "none"
+    },
+    "parry": {
+      "type": "object",
+      "properties": {
+        "damage_reduction": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Снижение урона",
+          "description": "Доля блокируемого урона в % (100 = без урона). Удары в спину, падения, огонь, яд и другой урон, который не блокирует щит, не снижаются.\nДиапазон: от 0 до 100 · По умолчанию: 50",
+          "default": 50.0
+        },
+        "durability_per_damage": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0,
+          "title": "Износ",
+          "description": "Потеря прочности за каждую единицу урона парированного удара, с округлением вниз (0.5 = половина урона удара; 0 = парирование никогда не изнашивает оружие). С оружием в каждой руке износ делится между ними. Идеальное парирование ничего не стоит.\nДиапазон: от 0 до 10 · По умолчанию: 0.5",
+          "default": 0.5
+        },
+        "perfect_window_seconds": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 2.0,
+          "title": "Окно идеального парирования",
+          "description": "В самом начале парирования: сколько секунд удар блокируется полностью, не изнашивая оружие. 0: никогда.\nДиапазон: от 0 до 2 · По умолчанию: 0.25",
+          "default": 0.25
+        },
+        "perfect_cooldown_seconds": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0,
+          "title": "Пауза между идеальными парированиями",
+          "description": "Сколько секунд после окна должно пройти, прежде чем новая защита сможет открыть следующее. Не даёт спамить правым кликом.\nДиапазон: от 0 до 10 · По умолчанию: 1",
+          "default": 1.0
+        },
+        "guard_break_seconds": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0,
+          "title": "Длительность пробития защиты",
+          "description": "Сколько секунд это оружие не может парировать после удара топором или оружием, отключающим щиты. Идеальное парирование не пробивается. 0: защита этого оружия никогда не пробивается.\nДиапазон: от 0 до 10 · По умолчанию: 1.5",
+          "default": 1.5
+        },
+        "perfect_damage_bonus": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 500.0,
+          "title": "Бонус урона после идеального парирования",
+          "description": "После идеального парирования дополнительный урон следующего удара в ближнем бою, в %. 0: без бонуса.\nДиапазон: от 0 до 500 · По умолчанию: 20",
+          "default": 20.0
+        },
+        "perfect_bonus_seconds": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 30.0,
+          "title": "Длительность бонуса",
+          "description": "Сколько секунд бонус доступен, если вы не наносите удар.\nДиапазон: от 0.5 до 30 · По умолчанию: 3",
+          "default": 3.0
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Парирование",
+      "description": "Настройки парирования, используются, если ability равно \"parry\". Пока правая кнопка зажата, вы двигаетесь медленно, а удары спереди ослабляются. Работает только с пустой второй рукой, с двуручным оружием или, для парного оружия, с другим парным оружием во второй руке. Щит во второй руке поднимается вместо этого."
+    },
+    "dash": {
+      "type": "object",
+      "properties": {
+        "distance": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 16.0,
+          "title": "Дистанция",
+          "description": "Примерная длина рывка по ровной земле, в блоках. Дальше на льду или в воздухе.\nДиапазон: от 0.5 до 16 · По умолчанию: 4",
+          "default": 4.0
+        },
+        "cooldown_seconds": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 60.0,
+          "title": "Перезарядка",
+          "description": "Время до следующего рывка, в секундах. Общее для всех материалов этого типа оружия.\nДиапазон: от 0.1 до 60 · По умолчанию: 2",
+          "default": 2.0
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "look",
+            "input"
+          ],
+          "title": "Направление",
+          "description": "\"look\": куда вы смотрите (выпад). \"input\": куда вы движетесь клавишами движения, например вбок, чтобы уклониться; вперёд, если ни одна клавиша не нажата.\nЗначения: look, input · По умолчанию: look",
+          "default": "look"
+        },
+        "allow_airborne": {
+          "type": "boolean",
+          "title": "Рывок в воздухе",
+          "description": "true: рывок работает и во время прыжка или падения. false: нужно стоять на земле.\nПо умолчанию: false",
+          "default": false
+        },
+        "hunger_cost": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 20.0,
+          "title": "Расход сытости",
+          "description": "Еда, расходуемая на каждый рывок, в единицах сытости (1 = половина окорочка; прыжок с бегом тратит около 0.05). Если больше 0, рывок невозможен, когда шкала голода на 3 окорочках или меньше, как и бег.\nДиапазон: от 0 до 20 · По умолчанию: 0.1",
+          "default": 0.1
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Рывок",
+      "description": "Настройки рывка, используются, если ability равно \"dash\". Правый клик бросает вас вперёд, затем у этого типа оружия начинается перезарядка (видна на панели быстрого доступа, общая для всех материалов). Работает только с пустой второй рукой или с оружием в ней, никогда верхом, в полёте на элитрах, в воде или лаве."
+    },
+    "combo": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "title": "Включено",
+          "description": "true: у этого оружия есть комбо.\nПо умолчанию: false",
+          "default": false
+        },
+        "reset_after_seconds": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 10.0,
+          "title": "Сброс через",
+          "description": "Комбо начинается сначала через столько секунд без попаданий. Смена оружия тоже сбрасывает его.\nДиапазон: от 0.5 до 10 · По умолчанию: 2",
+          "default": 2.0
+        },
+        "min_charge": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Минимальный заряд",
+          "description": "Удар, заряженный меньше этого процента (индикатор атаки под прицелом), сбрасывает комбо: частые клики не работают. 0 = считается каждый удар.\nДиапазон: от 0 до 100 · По умолчанию: 90",
+          "default": 90.0
+        },
+        "steps": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "properties": {
+              "both_hands": {
+                "type": "boolean",
+                "title": "Оба оружия",
+                "description": "true: если во второй руке тот же тип оружия, этот удар наносится обоими оружиями сразу: обе руки бьют, урон = среднее двух оружий, эффекты и износ обоих оружий.\nПо умолчанию: false",
+                "default": false
+              },
+              "radius": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 8.0,
+                "title": "Радиус области",
+                "description": "0 = обычный удар по цели. Если больше 0, удар задевает всех врагов на этом расстоянии (в блоках) и заменяет удар по площади.\nДиапазон: от 0 до 8 · По умолчанию: 0",
+                "default": 0.0
+              },
+              "angle": {
+                "type": "number",
+                "minimum": 10.0,
+                "maximum": 360.0,
+                "title": "Угол области",
+                "description": "Ширина области перед вами в градусах (90 = узкий конус, 180 = полукруг, 360 = вокруг). Используется только вместе с радиусом.\nДиапазон: от 10 до 360 · По умолчанию: 360",
+                "default": 360.0
+              },
+              "damage_multiplier": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 10.0,
+                "title": "Множитель урона",
+                "description": "Урон этого удара × это значение (1 = обычный, 1.5 = на 50% больше).\nДиапазон: от 0 до 10 · По умолчанию: 1",
+                "default": 1.0
+              },
+              "knockback": {
+                "type": "number",
+                "minimum": 0.0,
+                "maximum": 5.0,
+                "title": "Дополнительная отдача",
+                "description": "Дополнительная отдача этого удара в уровнях чар «Отдача» (1 = как Отдача I).\nДиапазон: от 0 до 5 · По умолчанию: 0",
+                "default": 0.0
+              },
+              "cooldown_multiplier": {
+                "type": "number",
+                "minimum": 0.1,
+                "maximum": 5.0,
+                "title": "Множитель перезарядки",
+                "description": "Перезарядка следующего удара × это значение (1.6 = на 60% дольше): мощному завершающему удару нужно время на восстановление.\nДиапазон: от 0.1 до 5 · По умолчанию: 1",
+                "default": 1.0
+              }
+            },
+            "patternProperties": {
+              "^_": {}
+            },
+            "additionalProperties": false
+          },
+          "title": "Удары",
+          "description": "Удары комбо по порядку; после последнего всё начинается заново. {} = обычный удар. Пример: [ {}, {}, { \"radius\": 3.5, \"angle\": 360 } ] = 3-й удар бьёт вокруг.\nНе более 8 элементов"
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Комбо",
+      "description": "Повторяющаяся серия ударов с особыми ударами. Каждый попавший удар продвигает комбо; удар в пустоту не считается. Особые удары всегда наносятся оружием в ведущей руке. У парного оружия комбо работает только с тем же типом оружия во второй руке."
+    },
+    "items": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "string"
+      },
+      "title": "Применяется также к",
+      "description": "Другие предметы, которые ведут себя как это оружие, через запятую: ID предметов или теги, начинающиеся с #. Они получают его парирование или рывок, комбо, эффекты, размашистый удар, пробивание брони, настройки двуручности и боя двумя оружиями, но сохраняют свои урон, скорость и дальность. Оружие мода никогда не меняется.\nПримеры: minecraft:diamond_sword, #minecraft:axes"
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "patternProperties": {
+    "^_": {}
+  },
+  "additionalProperties": false
+}

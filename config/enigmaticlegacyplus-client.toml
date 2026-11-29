@@ -4,6 +4,7 @@ quoteSubtitles = true
 # Range: 0 ~ 100
 deathQuoteChance = 50
 etheriumShieldIcon = true
+specialVisualEffects = true
 
 [magnetButton]
 	# Default: 0

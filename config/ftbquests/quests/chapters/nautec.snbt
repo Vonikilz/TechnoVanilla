@@ -7,6 +7,7 @@
 		id: "nautec:prismarine_crystal"
 	}
 	id: "634C234270B0BBF6"
+	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -141,6 +142,7 @@
 					id: "nautec:rusty_crate"
 				}
 				id: "02E4E36C7686D565"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "nautec:prismarine_crystal"

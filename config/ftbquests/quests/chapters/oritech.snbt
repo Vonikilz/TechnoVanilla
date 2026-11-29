@@ -10,6 +10,7 @@
 		id: "ftbquests:custom_icon"
 	}
 	id: "49966A225C9630F8"
+	images: [ ]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -420,7 +421,7 @@
 				item: { count: 1, id: "oritech:deep_drill_block" }
 				type: "item"
 			}]
-			x: 13.0d
+			x: 12.5d
 			y: 2.5d
 		}
 		{
@@ -438,7 +439,7 @@
 				item: { count: 1, id: "oritech:drone_port_block" }
 				type: "item"
 			}]
-			x: 14.0d
+			x: 13.5d
 			y: 1.5d
 		}
 		{
@@ -740,8 +741,8 @@
 					type: "item"
 				}
 			]
-			x: 15.5d
-			y: 0.0d
+			x: 15.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["07FA368632D7C5B6"]
@@ -923,6 +924,30 @@
 				type: "item"
 			}]
 			x: 6.0d
+			y: 2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["514DA15FE4E5EA83"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "oritech:reactor_controller"
+			}
+			id: "028217504125CAAF"
+			repeat_cooldown: 500
+			rewards: [{
+				command: "/tellraw @p [\"\",{\"text\":\"Wiki по Реактору\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://moddedmc.wiki/ru/project/oritech/latest/docs/reactor/introduction\"}}]"
+				icon: {
+					id: "oritech:reactor_controller"
+				}
+				id: "75F7A24B6B5FBCFB"
+				type: "command"
+			}]
+			tasks: [{
+				id: "668FA26D0D39219C"
+				type: "checkmark"
+			}]
+			x: 9.0d
 			y: 2.5d
 		}
 	]

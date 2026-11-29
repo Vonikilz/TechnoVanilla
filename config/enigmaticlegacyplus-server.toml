@@ -523,13 +523,16 @@
 		# Range: 0 ~ 50
 		resistanceProbability = 15
 
+	[blessItems.forgerCrystal]
+		unbreakableRestriction = true
+
 [sevenCurses]
 	# Default: 200
 	# Range: 100 ~ 500
 	painMultiplier = 200
 	# Default: 24.0
 	# Range: 4.0 ~ 100.0
-	neutralAngerRange = 36.0
+	neutralAngerRange = 32.0
 	# Default: 30
 	# Range: 0 ~ 100
 	armorDebuff = 50
@@ -547,7 +550,7 @@
 	fortuneBonus = 10
 	# Default: 300
 	# Range: 0 ~ 1000
-	experienceBonus = 500
+	experienceBonus = 1000
 	# Default: 10
 	# Range: 0 ~ 30
 	enchantingBonus = 30
@@ -556,10 +559,11 @@
 	ultraHardcore = false
 	# Default: 9
 	# Range: 0 ~ 10
-	maxSoulCrystalLoss = 9
+	maxSoulCrystalLoss = 10
 	forTheWorthy = true
 	neutralWhiteList = ["minecraft:bee"]
 	eternalBurning = true
 	enableEnderRing = true
 	uniqueLegacy = true
 	giveStarterGear = true
+	immediatelyCurseBoost = false

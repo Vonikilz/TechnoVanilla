@@ -7,6 +7,7 @@
 		id: "ae2:controller"
 	}
 	id: "704B93067DCCA906"
+	images: [ ]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -147,6 +148,7 @@
 					id: "ae2:not_so_mysterious_cube"
 				}
 				id: "5567E313065FFD7E"
+				observation_type: "block"
 				observe_type: 0
 				timer: 0L
 				to_observe: "ae2:mysterious_cube"

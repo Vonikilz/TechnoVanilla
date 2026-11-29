@@ -1,0 +1,468 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Настройки снаряжения Better Weaponry",
+  "type": "object",
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "title": "Версия формата",
+      "description": "Версия формата файла. Оставьте 1.\nДиапазон: от 1 до 1 · По умолчанию: 1",
+      "default": 1
+    },
+    "shield_perfect_window_seconds": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 2.0,
+      "title": "Окно идеального блока щитом",
+      "description": "Сколько секунд после поднятия щита удар считается идеальным блоком. 0: никогда.\nДиапазон: от 0 до 2 · По умолчанию: 0.25",
+      "default": 0.25
+    },
+    "shield_perfect_cooldown_seconds": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 10.0,
+      "title": "Пауза между идеальными блоками",
+      "description": "Сколько секунд после окна должно пройти, прежде чем поднятие щита откроет новое.\nДиапазон: от 0 до 10 · По умолчанию: 1",
+      "default": 1.0
+    },
+    "shield_perfect_damage_bonus": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 500.0,
+      "title": "Бонус урона после идеального блока",
+      "description": "Дополнительный урон следующего удара в ближнем бою после идеального блока щитом, в %. 0: без бонуса.\nДиапазон: от 0 до 500 · По умолчанию: 20",
+      "default": 20.0
+    },
+    "shield_perfect_bonus_seconds": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 30.0,
+      "title": "Длительность бонуса щита",
+      "description": "Сколько секунд этот бонус доступен, если вы не наносите удар.\nДиапазон: от 0.5 до 30 · По умолчанию: 3",
+      "default": 3.0
+    },
+    "shield_perfect_knockback": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 5.0,
+      "title": "Отбрасывание при идеальном блоке",
+      "description": "Насколько идеальный блок щитом отбрасывает атакующего в ближнем бою. 0: без отбрасывания.\nДиапазон: от 0 до 5 · По умолчанию: 0.4",
+      "default": 0.4
+    },
+    "reflect_arrows": {
+      "type": "boolean",
+      "title": "Идеальные блоки отражают стрелы",
+      "description": "true: стрела, остановленная идеальным блоком щитом, летит обратно в стрелка.\nПо умолчанию: true",
+      "default": true
+    },
+    "replace_vanilla_gear": {
+      "type": "boolean",
+      "title": "Заменять обычное снаряжение (добыча, торговля)",
+      "description": "true: добыча и жители дают версии мода вместо обычного предмета.\nПо умолчанию: true",
+      "default": true
+    },
+    "loot_upgrade_chance": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "title": "Шанс лучшего материала в добыче",
+      "description": "В добыче, начиная с дерева: шанс в % перейти к следующему материалу (золото, камень, железо, алмаз, незерит). Бросается заново на каждом шаге.\nДиапазон: от 0 до 100 · По умолчанию: 20",
+      "default": 20.0
+    },
+    "enchanted_book_chance": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "title": "Шанс зачарованной книги в сундуках",
+      "description": "Шанс в %, что сундук в Незере или Энде содержит книгу с зачарованием мода.\nДиапазон: от 0 до 100 · По умолчанию: 20",
+      "default": 20.0
+    },
+    "reflective_cooldown_seconds": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 60.0,
+      "title": "Перезарядка отражения",
+      "description": "Сколько секунд оружие или щит перезаряжаются после отражения урона. 0: нет.\nДиапазон: от 0 до 60 · По умолчанию: 5",
+      "default": 5.0
+    },
+    "projectile_speed_multipliers": {
+      "type": "object",
+      "properties": {
+        "wooden": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "stone": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "iron": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "golden": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "diamond": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "netherite": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "steel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "bronze": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "silver": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "lead": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "nickel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "aluminum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "electrum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "constantan": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "osmium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "refined_obsidian": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "refined_glowstone": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "invar": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "signalum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "lumium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "enderium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "brass": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "andesite_alloy": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "manasteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "elementium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "terrasteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "ironwood": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "steeleaf": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "knightmetal": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "fiery": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "certus_quartz": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "fluix": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "zanite": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "gravitite": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "warden": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "dragonbone": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "fire_dragonsteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "ice_dragonsteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "lightning_dragonsteel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "cobalt": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "manyullyn": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "allthemodium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "vibranium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "unobtainium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "ignitium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "cursium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "cloggrum": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "froststeel": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "utherium": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        },
+        "forgotten": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0
+        }
+      },
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0.1,
+        "maximum": 5.0
+      },
+      "title": "Скорость снарядов по материалу",
+      "description": "Множитель скорости снарядов луков и арбалетов по ID материала, напр. {\"iron\": 1.2}. Урон стрелы зависит от этой скорости: 1 соответствует обычному луку, каменному. Остальные материалы используют свой множитель урона минус 0,34.\nДиапазон: от 0.1 до 5"
+    },
+    "projectile_speed_cap": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 5.0,
+      "title": "Максимальная скорость снарядов",
+      "description": "Наибольший множитель скорости для любого материала. Урон стрелы зависит от скорости: это сдерживает очень сильные материалы из модов.\nДиапазон: от 0.1 до 5 · По умолчанию: 2",
+      "default": 2.0
+    },
+    "golden_draw_time": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 1.0,
+      "title": "Время натяжения золота",
+      "description": "Время натяжения или зарядки золотых луков и арбалетов относительно обычных. 0,5: вдвое быстрее.\nДиапазон: от 0.1 до 1 · По умолчанию: 0.5",
+      "default": 0.5
+    },
+    "shurikens": {
+      "type": "object",
+      "properties": {
+        "throw_speed": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 5.0,
+          "title": "Скорость броска",
+          "description": "Скорость каменного сюрикена. Полностью натянутая стрела летит со скоростью 3. Урон зависит от скорости.\nДиапазон: от 0.1 до 5 · По умолчанию: 2",
+          "default": 2.0
+        },
+        "base_damage": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 20.0,
+          "title": "Базовый урон",
+          "description": "Умножается на скорость при попадании и округляется вверх. У стрелы 2.\nДиапазон: от 0 до 20 · По умолчанию: 1.5",
+          "default": 1.5
+        },
+        "cooldown_seconds": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 10.0,
+          "title": "Задержка между бросками",
+          "description": "Время до следующего броска этого сюрикена, в секундах.\nДиапазон: от 0 до 10 · По умолчанию: 0.6",
+          "default": 0.6
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Сюрикены",
+      "description": "Настройки сюрикенов. Каждый бросок тратит 1 прочности, подбор возвращает её. Материал меняет скорость, как у луков."
+    },
+    "mobs": {
+      "type": "object",
+      "properties": {
+        "upgrade_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Шанс лучшего материала",
+          "description": "Шанс в % перейти к следующему материалу, бросается на каждом шаге, на высокой сложности в 1,5 раза выше. Предел: железо в Верхнем мире, алмаз в Незере и Энде, на высокой сложности на шаг больше (кроме Энда).\nДиапазон: от 0 до 100 · По умолчанию: 9.5",
+          "default": 9.5
+        },
+        "modded_weapon_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Шанс оружия мода",
+          "description": "Шанс в %, что обычное оружие или инструмент враждебного моба станет оружием мода. 0: мобы сохраняют обычное оружие.\nДиапазон: от 0 до 100 · По умолчанию: 50",
+          "default": 50.0
+        },
+        "dual_wield_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Шанс двух оружий",
+          "description": "Среди мобов с оружием мода: шанс в % иметь оружие в каждой руке. Оружие из второй руки никогда не выпадает.\nДиапазон: от 0 до 100 · По умолчанию: 5",
+          "default": 5.0
+        },
+        "ninja_skeleton_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Шанс скелета-ниндзя",
+          "description": "Шанс в %, что скелет метает сюрикены вместо стрельбы из лука.\nДиапазон: от 0 до 100 · По умолчанию: 5",
+          "default": 5.0
+        },
+        "captain_shield": {
+          "type": "boolean",
+          "title": "Щиты капитанов",
+          "description": "true: капитаны патрулей и рейдов носят щит мода во второй руке. Он никогда не выпадает.\nПо умолчанию: true",
+          "default": true
+        },
+        "guard_chance": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 100.0,
+          "title": "Шанс защиты",
+          "description": "Каждую секунду рядом с целью: шанс в %, что моб со щитом или парирующим оружием поднимет защиту. Топор её пробивает.\nДиапазон: от 0 до 100 · По умолчанию: 25",
+          "default": 25.0
+        }
+      },
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "title": "Мобы",
+      "description": "Оружие и поведение мобов. Вооружённых мобов не больше, чем в обычной игре: только моб, который получил бы обычное оружие или инструмент, может получить вместо него оружие мода."
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "patternProperties": {
+    "^_": {}
+  },
+  "additionalProperties": false
+}

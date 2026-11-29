@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "752A1E9125BCBEF9"
+	filename: "752a1e9125bcbef9"
 	group: "2363E53A8E84B337"
 	icon: {
 		id: "undead_revamp2:chainsword"
@@ -10,6 +10,7 @@
 	images: [
 		{
 			height: 1.0d
+			id: "38E5B222CBC44791"
 			image: "royalvariations:item/spiritual_crown"
 			rotation: 0.0d
 			width: 1.0d
@@ -18,6 +19,7 @@
 		}
 		{
 			height: 1.0d
+			id: "11BA8506668515BB"
 			image: "deeperdarker:item/heart_of_the_deep"
 			rotation: 0.0d
 			width: 1.0d
@@ -26,6 +28,7 @@
 		}
 		{
 			height: 1.0d
+			id: "5505012C270582EC"
 			image: "block_factorys_bosses:item/knight"
 			rotation: 0.0d
 			width: 1.0d
@@ -34,6 +37,7 @@
 		}
 		{
 			height: 2.0d
+			id: "2C727856CB95793E"
 			image: "undead_revamp2:item/toomuchtostomuch"
 			rotation: 0.0d
 			width: 2.0d
@@ -42,6 +46,7 @@
 		}
 		{
 			height: 1.0d
+			id: "35E076B1DBDC1944"
 			image: "mythsandlegends:item/cursed_core"
 			rotation: 0.0d
 			width: 1.0d
@@ -50,6 +55,7 @@
 		}
 		{
 			height: 1.0d
+			id: "32CAF6E29FDAE117"
 			image: "dungeonsdelight:item/logo_item"
 			rotation: 0.0d
 			width: 1.0d
@@ -58,6 +64,7 @@
 		}
 		{
 			height: 1.0d
+			id: "40FD5311FC4727B5"
 			image: "upgrade_aquatic:textures/painting/sightless.png"
 			rotation: 0.0d
 			width: 1.0d

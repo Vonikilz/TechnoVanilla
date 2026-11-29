@@ -1,12 +1,13 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "1092B4BDD6EDE09E"
+	filename: "1092b4bdd6ede09e"
 	group: "74BE1C5C28E7AE94"
 	icon: {
 		id: "minecraft:hopper"
 	}
 	id: "1092B4BDD6EDE09E"
+	images: [ ]
 	order_index: 8
 	quest_links: [ ]
 	quests: [

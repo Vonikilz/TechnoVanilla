@@ -7,6 +7,7 @@
 		id: "deeperdarker:heart_of_the_deep"
 	}
 	id: "512154B70D57F8C5"
+	images: [ ]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -125,17 +126,24 @@
 			}
 			id: "5803E9EF750A8023"
 			shape: "pentagon"
-			tasks: [{
-				dimension: "deeperdarker:otherside"
-				icon: {
-					components: {
-						"ftbquests:icon": "deeperdarker:block/otherside_portal"
+			tasks: [
+				{
+					dimension: "deeperdarker:otherside"
+					icon: {
+						components: {
+							"ftbquests:icon": "deeperdarker:block/otherside_portal"
+						}
+						id: "ftbquests:custom_icon"
 					}
-					id: "ftbquests:custom_icon"
+					id: "53E5E14C3926527D"
+					type: "dimension"
 				}
-				id: "53E5E14C3926527D"
-				type: "dimension"
-			}]
+				{
+					id: "67AD72A82A5BC5C0"
+					item: { count: 1, id: "deeperdarker:heart_of_the_deep" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -164,6 +172,9 @@
 		}
 		{
 			dependencies: ["438F5A6EAA2A18F8"]
+			icon: {
+				id: "deeperdarker:resonarium_plate"
+			}
 			id: "50AB1772B49EBC32"
 			rewards: [{
 				exclude_from_claim_all: true

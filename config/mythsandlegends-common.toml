@@ -1,3 +1,6 @@
+#Should Override Minecraft Cape
+overrideMinecraftCape = false
+
 [mobs]
 	#Enable or disable Imp
 	disable_imp = false

@@ -7,11 +7,28 @@
 		id: "enigmaticlegacyplus:the_acknowledgment"
 	}
 	id: "126C33E4B5287B0B"
+	images: [ ]
 	order_index: 2
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "0A800ACA42669E9A"
+			linked_quest: "4C0122965466CE80"
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			id: "62A6CA5E104B5377"
+			linked_quest: "78F0823043CB403D"
+			x: 16.0d
+			y: -3.5d
+		}
+	]
 	quests: [
 		{
 			hide_until_deps_complete: true
+			icon: {
+				id: "enigmaticlegacyplus:the_acknowledgment"
+			}
 			id: "34245546594077FA"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -21,12 +38,24 @@
 			}]
 			shape: "pentagon"
 			size: 1.5d
-			tasks: [{
-				id: "3C013EB4BD79BD4E"
-				item: { count: 1, id: "enigmaticlegacyplus:the_acknowledgment" }
-				type: "item"
-			}]
-			x: 0.5d
+			tasks: [
+				{
+					id: "3C013EB4BD79BD4E"
+					item: { count: 1, id: "enigmaticlegacyplus:the_acknowledgment" }
+					type: "item"
+				}
+				{
+					id: "115D2EA92E341653"
+					item: { count: 1, id: "enigmaticlegacyplus:cursed_ring" }
+					type: "item"
+				}
+				{
+					id: "6B9CE63C061A5254"
+					item: { components: { "ftbfiltersystem:filter": "or(item(enigmaticlegacyplus:unwitnessed_amulet)item(enigmaticlegacyplus:enigmatic_amulet_red)item(enigmaticlegacyplus:enigmatic_amulet_aqua)item(enigmaticlegacyplus:enigmatic_amulet_violet)item(enigmaticlegacyplus:enigmatic_amulet_magenta)item(enigmaticlegacyplus:enigmatic_amulet_green)item(enigmaticlegacyplus:enigmatic_amulet_black)item(enigmaticlegacyplus:enigmatic_amulet_blue))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -0.75d
 			y: -1.5d
 		}
 		{
@@ -44,7 +73,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:blank_scroll" }
 				type: "item"
 			}]
-			x: -6.5d
+			x: -5.5d
 			y: -2.0d
 		}
 		{
@@ -80,8 +109,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:golden_ring" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: -4.0d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["590B988E88A0C5E2"]
@@ -165,8 +194,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:quartz_ring" }
 				type: "item"
 			}]
-			x: 8.5d
-			y: -4.0d
+			x: 5.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["5D9183077F009BCB"]
@@ -183,8 +212,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:forger_gem" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -4.0d
+			x: 7.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["129372B25346C0EC"]
@@ -201,8 +230,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:ethereal_forging_charm" }
 				type: "item"
 			}]
-			x: 11.5d
-			y: -4.0d
+			x: 7.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["788B3D5710B2CD11"]
@@ -218,7 +247,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:xp_scroll" }
 				type: "item"
 			}]
-			x: -9.0d
+			x: -8.0d
 			y: -2.5d
 		}
 		{
@@ -237,8 +266,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:spellstone_table" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 3.0d
+			x: 18.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -274,8 +303,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:ocean_stone" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 6.0d
+			x: 18.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -291,8 +320,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:eye_of_nebula" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 5.5d
+			x: 20.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -308,8 +337,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:golem_heart" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: 4.5d
+			x: 21.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -325,8 +354,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:blazing_core" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 6.0d
+			x: 19.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -342,8 +371,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:angel_blessing" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 6.0d
+			x: 17.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -359,8 +388,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:void_pearl" }
 				type: "item"
 			}]
-			x: -6.5d
-			y: 3.5d
+			x: 16.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -376,8 +405,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:etherium_core" }
 				type: "item"
 			}]
-			x: -6.0d
-			y: 5.5d
+			x: 16.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -393,8 +422,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:the_cube" }
 				type: "item"
 			}]
-			x: -6.5d
-			y: 4.5d
+			x: 16.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -431,7 +460,7 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["78F0823043CB403D"]
 			id: "06C7A0F84F54E0CD"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -441,12 +470,16 @@
 			}]
 			shape: "pentagon"
 			tasks: [{
-				id: "08B86B886E23E6E8"
-				item: { count: 1, id: "enigmaticlegacyplus:ichor_droplet" }
-				type: "item"
+				entity: "enigmaticlegacyplus:ichor_sprite"
+				icon: {
+					id: "enigmaticlegacyplus:sacred_crystal"
+				}
+				id: "04864E6DEA8BB5DB"
+				type: "kill"
+				value: 1L
 			}]
-			x: -4.0d
-			y: 1.5d
+			x: 18.5d
+			y: -3.5d
 		}
 		{
 			dependencies: ["05DE6BCA5D096B60"]
@@ -462,8 +495,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:heaven_scroll" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 7.0d
+			x: 17.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["1473CAD09A86C26E"]
@@ -479,8 +512,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:fabulous_scroll" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: 8.0d
+			x: 17.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -496,7 +529,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:darkest_scroll" }
 				type: "item"
 			}]
-			x: -5.0d
+			x: -4.0d
 			y: 1.5d
 		}
 		{
@@ -584,7 +617,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:forgotten_ice" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -5.0d
 			y: 1.0d
 		}
 		{
@@ -601,7 +634,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:revival_leaf" }
 				type: "item"
 			}]
-			x: -6.5d
+			x: -5.5d
 			y: 0.0d
 		}
 		{
@@ -618,7 +651,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:lost_engine" }
 				type: "item"
 			}]
-			x: -6.5d
+			x: -5.5d
 			y: -1.0d
 		}
 		{
@@ -636,7 +669,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:recall_potion" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -5.0d
 			y: -4.0d
 		}
 		{
@@ -653,7 +686,7 @@
 				item: { components: { "enigmaticlegacyplus:wormhole_uuid": "27206041-a2da-4f24-ba0c-a71db8bcb9eb" }, count: 1, id: "enigmaticlegacyplus:wormhole_potion" }
 				type: "item"
 			}]
-			x: -7.5d
+			x: -6.5d
 			y: -4.0d
 		}
 		{
@@ -670,8 +703,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:mending_mixture" }
 				type: "item"
 			}]
-			x: -5.0d
-			y: -4.5d
+			x: -3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -706,8 +739,8 @@
 				item: { components: { "enigmaticlegacyplus:taintable": 1b }, count: 1, id: "enigmaticlegacyplus:earth_heart" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.0d
+			x: 4.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["380124E534559D33"]
@@ -723,11 +756,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:mining_charm" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 4.0d
+			x: 4.5d
+			y: 3.0d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["78F0823043CB403D"]
 			id: "709F80C020E15A2A"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -740,8 +773,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:monster_charm" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.5d
+			x: 14.5d
+			y: -2.0d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -757,8 +790,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:extradimensional_eye" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 1.5d
+			x: 4.0d
+			y: -1.0d
 		}
 		{
 			dependencies: ["380124E534559D33"]
@@ -774,11 +807,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:infinimeal" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 4.0d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["5FCEE70925FD6D0C"]
 			id: "320523F6D222638D"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -791,11 +824,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:execution_axe" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 1.5d
+			x: 13.0d
+			y: -3.5d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["78F0823043CB403D"]
 			id: "5ED07E7AF9DEF44C"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -808,11 +841,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:void_stone" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 13.5d
+			y: -5.5d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["78F0823043CB403D"]
 			id: "5FCEE70925FD6D0C"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -825,8 +858,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:infernal_cinder" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -1.0d
+			x: 14.5d
+			y: -3.0d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -842,11 +875,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:hell_blade_charm" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -2.0d
+			x: 3.5d
+			y: -4.0d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["78F0823043CB403D"]
 			id: "323FCD14787AC338"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -859,8 +892,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:forbidden_fruit" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: -3.0d
+			x: 13.0d
+			y: -4.5d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -893,7 +926,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:antique_bag" }
 				type: "item"
 			}]
-			x: 3.0d
+			x: 2.0d
 			y: -4.5d
 		}
 		{
@@ -910,7 +943,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:lore_inscriber" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 1.0d
 			y: -4.5d
 		}
 		{
@@ -927,11 +960,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:lore_fragment" }
 				type: "item"
 			}]
-			x: 1.0d
+			x: 0.0d
 			y: -4.5d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["4C0122965466CE80"]
 			id: "112223873DF1BD84"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -945,8 +978,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:astral_dust" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 1.0d
+			x: 10.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["112223873DF1BD84"]
@@ -996,7 +1029,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:cosmic_cake" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 7.0d
 			y: 0.5d
 		}
 		{
@@ -1013,11 +1046,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:ascension_amulet" }
 				type: "item"
 			}]
-			x: 10.0d
+			x: 7.0d
 			y: -0.5d
 		}
 		{
-			dependencies: ["34245546594077FA"]
+			dependencies: ["4C0122965466CE80"]
 			id: "5E15D631FCA9117F"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1031,8 +1064,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:etherium_ingot" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -4.5d
+			x: 10.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -1052,10 +1085,7 @@
 			y: -4.5d
 		}
 		{
-			dependencies: [
-				"380124E534559D33"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["380124E534559D33"]
 			hide_until_deps_complete: true
 			id: "2E1940CAF25EDB83"
 			rewards: [{
@@ -1074,10 +1104,7 @@
 			y: 4.0d
 		}
 		{
-			dependencies: [
-				"34245546594077FA"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["112223873DF1BD84"]
 			hide_until_deps_complete: true
 			id: "7FB08ACAB8129DE3"
 			rewards: [{
@@ -1091,8 +1118,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:astral_fruit" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: -4.5d
+			x: 8.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2E1940CAF25EDB83"]
@@ -1108,7 +1135,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:twisted_mirror" }
 				type: "item"
 			}]
-			x: 2.5d
+			x: 2.0d
 			y: 7.0d
 		}
 		{
@@ -1125,7 +1152,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:infernal_shield" }
 				type: "item"
 			}]
-			x: 3.5d
+			x: 3.0d
 			y: 7.0d
 		}
 		{
@@ -1142,7 +1169,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:berserk_emblem" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: 7.0d
 		}
 		{
@@ -1159,14 +1186,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:sanguinary_handbook" }
 				type: "item"
 			}]
-			x: 4.5d
+			x: 4.0d
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"34245546594077FA"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["34245546594077FA"]
 			hide_until_deps_complete: true
 			id: "73D65634C28CBFAB"
 			rewards: [{
@@ -1181,8 +1205,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:evil_essence" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -4.5d
+			x: 4.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["73D65634C28CBFAB"]
@@ -1198,8 +1222,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:evil_ingot" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: -6.5d
+			x: 4.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["2E1940CAF25EDB83"]
@@ -1219,7 +1243,7 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["2E1940CAF25EDB83"]
+			dependencies: ["73D65634C28CBFAB"]
 			id: "56543DCC9A23B2BF"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1227,16 +1251,17 @@
 				table_id: 7351918268521242351L
 				type: "random"
 			}]
+			shape: "hexagon"
 			tasks: [{
 				id: "69AEE115E725C27D"
 				item: { count: 1, id: "enigmaticlegacyplus:cursed_stone" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 6.0d
+			x: 4.5d
+			y: -4.0d
 		}
 		{
-			dependencies: ["2E1940CAF25EDB83"]
+			dependencies: ["73D65634C28CBFAB"]
 			id: "099EF3E81BADF609"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1249,8 +1274,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:the_twist" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 6.5d
+			x: 3.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["3AD37BE423A0C1A9"]
@@ -1283,7 +1308,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:totem_of_malice" }
 				type: "item"
 			}]
-			x: 5.5d
+			x: 2.5d
 			y: -6.5d
 		}
 		{
@@ -1300,8 +1325,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:enchanter_pearl" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -5.5d
+			x: 5.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["73D65634C28CBFAB"]
@@ -1317,14 +1342,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:ender_slayer" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: -6.0d
+			x: 5.5d
+			y: -4.5d
 		}
 		{
-			dependencies: [
-				"380124E534559D33"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["380124E534559D33"]
 			hide_until_deps_complete: true
 			id: "43D8DB83D104E680"
 			rewards: [{
@@ -1339,14 +1361,11 @@
 				item: { components: { "enigmaticlegacyplus:taintable": 1b }, count: 1, id: "enigmaticlegacyplus:pure_heart" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 2.5d
+			x: 6.5d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"06C7A0F84F54E0CD"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["06C7A0F84F54E0CD"]
 			hide_until_deps_complete: true
 			id: "0478F469005C0BEE"
 			rewards: [{
@@ -1360,28 +1379,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:ichor_curse_bottle" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"48388EEDF6BBBF77"
-				"34245546594077FA"
-			]
-			hide_until_deps_complete: true
-			id: "6D057167CBE75D69"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "29D904B2A0DD9EED"
-				table_id: 7351918268521242351L
-				type: "random"
-			}]
-			tasks: [{
-				id: "6227D23962A841A9"
-				item: { count: 1, id: "enigmaticlegacyplus:sacred_crystal" }
-				type: "item"
-			}]
-			x: -1.0d
+			x: 20.0d
 			y: -4.5d
 		}
 		{
@@ -1398,8 +1396,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:the_bless" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 2.0d
+			x: 7.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["3AD37BE423A0C1A9"]
@@ -1432,11 +1430,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:earth_promise" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 3.0d
+			x: 8.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["56543DCC9A23B2BF"]
+			dependencies: ["43D8DB83D104E680"]
 			id: "741E5EE7CB766FB4"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1444,13 +1442,14 @@
 				table_id: 7351918268521242351L
 				type: "random"
 			}]
+			shape: "hexagon"
 			tasks: [{
 				id: "214AF312542203C3"
 				item: { count: 1, id: "enigmaticlegacyplus:bless_stone" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 6.0d
+			x: 5.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["2E1940CAF25EDB83"]
@@ -1483,8 +1482,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:cursed_scroll" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 7.0d
+			x: 0.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["2E1940CAF25EDB83"]
@@ -1500,8 +1499,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:avarice_scroll" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: 2.5d
+			x: 5.0d
+			y: 6.5d
 		}
 		{
 			dependencies: ["2E1940CAF25EDB83"]
@@ -1521,7 +1520,7 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["099EF3E81BADF609"]
+			dependencies: ["76C27648B1F55294"]
 			id: "2D3F53958BBC915D"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1534,14 +1533,11 @@
 				item: { components: { "enigmaticlegacyplus:eldritch_timer": 0.0f }, count: 1, id: "enigmaticlegacyplus:the_infinitum" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: 6.5d
+			x: 11.5d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"45AB64BD30B12A12"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["76C27648B1F55294"]
 			hide_until_deps_complete: true
 			id: "4CFCD96D33DAD0DF"
 			rewards: [{
@@ -1555,14 +1551,11 @@
 				item: { components: { "enigmaticlegacyplus:eldritch_timer": 0.0f }, count: 1, id: "enigmaticlegacyplus:eldritch_amulet" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 13.0d
 			y: -0.5d
 		}
 		{
-			dependencies: [
-				"101C2BF9DBB0D904"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["76C27648B1F55294"]
 			hide_until_deps_complete: true
 			id: "5A0DD999F5772D01"
 			rewards: [{
@@ -1576,14 +1569,11 @@
 				item: { components: { "enigmaticlegacyplus:eldritch_timer": 0.0f }, count: 1, id: "enigmaticlegacyplus:desolation_ring" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: 3.5d
+			x: 14.5d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"101C2BF9DBB0D904"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["76C27648B1F55294"]
 			hide_until_deps_complete: true
 			id: "0BCEE73BB429FB1D"
 			rewards: [{
@@ -1597,8 +1587,8 @@
 				item: { components: { "enigmaticlegacyplus:eldritch_timer": 0.0f }, count: 1, id: "enigmaticlegacyplus:chaos_elytra" }
 				type: "item"
 			}]
-			x: -7.5d
-			y: 4.5d
+			x: 11.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5E15D631FCA9117F"]
@@ -1615,8 +1605,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:ethereal_lantern" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: -5.5d
+			x: 8.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["1CFE2FE2B61B20B8"]
@@ -1632,8 +1622,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:illusion_lantern" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: 3.5d
+			x: 21.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -1649,7 +1639,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:void_tome" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -1.0d
 			y: -4.5d
 		}
 		{
@@ -1666,7 +1656,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:twisted_potion" }
 				type: "item"
 			}]
-			x: -7.0d
+			x: -6.0d
 			y: -5.0d
 		}
 		{
@@ -1683,8 +1673,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:scorched_charm" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 7.0d
+			x: 19.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["788B3D5710B2CD11"]
@@ -1700,11 +1690,11 @@
 				item: { count: 1, id: "enigmaticlegacyplus:explorer_scroll" }
 				type: "item"
 			}]
-			x: -8.5d
+			x: -7.5d
 			y: -3.5d
 		}
 		{
-			dependencies: ["1FFC427262213D8C"]
+			dependencies: ["76C27648B1F55294"]
 			id: "1481017EF0B34FD2"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -1717,8 +1707,8 @@
 				item: { components: { "enigmaticlegacyplus:eldritch_timer": 0.0f }, count: 1, id: "enigmaticlegacyplus:violence_scroll" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 8.0d
+			x: 13.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["5E14590048010FEC"]
@@ -1734,8 +1724,8 @@
 				item: { count: 1, id: "enigmaticlegacyplus:thunder_scroll" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: 7.0d
+			x: 18.5d
+			y: 2.0d
 		}
 		{
 			dependencies: ["34245546594077FA"]
@@ -1751,7 +1741,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:guardian_heart" }
 				type: "item"
 			}]
-			x: -6.5d
+			x: -5.5d
 			y: -3.0d
 		}
 		{
@@ -1768,7 +1758,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:survivor_scroll" }
 				type: "item"
 			}]
-			x: -9.0d
+			x: -8.0d
 			y: -1.5d
 		}
 		{
@@ -1785,7 +1775,7 @@
 				item: { count: 1, id: "enigmaticlegacyplus:hunter_scroll" }
 				type: "item"
 			}]
-			x: -8.5d
+			x: -7.5d
 			y: -0.5d
 		}
 		{
@@ -1802,71 +1792,253 @@
 				item: { count: 1, id: "enigmaticlegacyplus:escape_scroll" }
 				type: "item"
 			}]
-			x: -6.0d
+			x: -5.0d
 			y: -5.5d
 		}
 		{
 			dependencies: ["5FCEE70925FD6D0C"]
 			id: "7A49CCD36931C213"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DA8F35D550C6294"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
 			tasks: [{
 				id: "4827718E7C54630D"
 				item: { count: 1, id: "enigmaticlegacyplus:infernal_ring" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: -1.0d
+			x: 13.0d
+			y: -2.5d
 		}
 		{
-			dependencies: [
-				"06C7A0F84F54E0CD"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["06C7A0F84F54E0CD"]
 			hide_until_deps_complete: true
 			id: "7EB23E0A0980D11A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33AC83DF5AF16E99"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
 			tasks: [{
 				id: "67DA13791D077ED3"
 				item: { count: 1, id: "enigmaticlegacyplus:sacred_chalice" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: 2.5d
+			x: 18.5d
+			y: -5.0d
 		}
 		{
-			dependencies: [
-				"129372B25346C0EC"
-				"48388EEDF6BBBF77"
-			]
+			dependencies: ["129372B25346C0EC"]
 			hide_until_deps_complete: true
 			id: "16E2A7030C3DA8F7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D851B5509C87D17"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
 			tasks: [{
 				id: "46F4ED5BCD31D212"
 				item: { count: 1, id: "enigmaticlegacyplus:forger_crystal" }
 				type: "item"
 			}]
-			x: 11.5d
+			x: 8.5d
 			y: -3.0d
 		}
 		{
 			dependencies: ["43D8DB83D104E680"]
 			id: "2EC3651E373BFCBE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63DE1CCF7812FC37"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
 			tasks: [{
 				id: "5E34EA4653B46FDD"
 				item: { count: 1, id: "enigmaticlegacyplus:redemption_amulet" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: 4.0d
+			x: 4.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["2E1940CAF25EDB83"]
+			dependencies: ["76C27648B1F55294"]
 			id: "7C8CDA8967A9BB33"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "24EC1EDFA9F63EAB"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
 			tasks: [{
 				id: "3B0D7C67C22EB0AF"
 				item: { components: { "enigmaticlegacyplus:eldritch_timer": 0.0f }, count: 1, id: "enigmaticlegacyplus:annihilating_sword" }
 				type: "item"
 			}]
-			x: 5.0d
-			y: 5.0d
+			x: 14.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4C0122965466CE80"]
+			id: "76C27648B1F55294"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "108EABA54480F004"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			shape: "pentagon"
+			tasks: [{
+				id: "0E4A85B688670B73"
+				item: { components: { "enigmaticlegacyplus:eldritch_timer": 0.0f }, count: 1, id: "enigmaticlegacyplus:abyssal_heart" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["43D8DB83D104E680"]
+			id: "0288C8830B34CD3E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53BCAC52A9231720"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58CC0E658435BD85"
+				item: { count: 1, id: "enigmaticlegacyplus:bless_potion" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["76C27648B1F55294"]
+			id: "496B332475D81007"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D103D0283C41D55"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3BF47EDDFC64137F"
+				item: { count: 1, id: "enigmaticlegacyplus:dimness_charm" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1812F45A385E9442"]
+			id: "61BD46A804BA2137"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "16983A98FAE632D6"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D58C82619DB7D53"
+				item: { count: 1, id: "enigmaticlegacyplus:cosmic_scroll" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["112223873DF1BD84"]
+			id: "7886CC05B94E1DDC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73CDA8AF88B35CF4"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68E109102DE120C6"
+				item: { count: 1, id: "enigmaticlegacyplus:starlight_pearl" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["34245546594077FA"]
+			id: "68A4141E396F972E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E369AE8EB34FEB8"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60B1E6293BDBD547"
+				item: { count: 1, id: "enigmaticlegacyplus:insignia" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["06C7A0F84F54E0CD"]
+			id: "124FF71A335CC07B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BA287244BB72D68"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3AD197275CD61556"
+				item: { count: 1, id: "enigmaticlegacyplus:ichor_charm" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5D9183077F009BCB"]
+			hide_until_deps_complete: true
+			id: "223D82CFBC96F786"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45F3A3441399F15A"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "56D8DA540E5265FD"
+				item: { count: 1, id: "enigmaticlegacyplus:starlight_ring" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2DE330541D716259"]
+			icon: {
+				id: "enigmaticlegacyplus:spellstone_sword"
+			}
+			id: "45A7FCD4EEA9016C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C5B3C9E9850B642"
+				table_id: 7351918268521242351L
+				type: "random"
+			}]
+			tasks: [{
+				id: "02B19A80CE045DC5"
+				item: { count: 1, id: "enigmaticlegacyplus:spellstone_sword" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
 		}
 	]
 }
