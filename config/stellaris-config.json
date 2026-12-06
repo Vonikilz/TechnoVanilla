@@ -6,7 +6,7 @@
   "landerExplodeWhenTooFast": false,
   "enableCannedFoodSystem": true,
   "oilConfig": {
-    "chunkOilChance": 5,
+    "chunkOilChance": 1,
     "minOil": 5,
     "maxOil": 10
   },

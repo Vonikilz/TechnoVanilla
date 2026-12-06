@@ -843,7 +843,7 @@
 		""
 		"Добавляет много страшных монстров"
 		"{@pagebreak}"
-		"Myths & Legends от oVinter"
+		"Myths and Legends от oVinter"
 		""
 		"Добавлят монстров и структуры в стиле тёмного фентези"
 		"{@pagebreak}"
@@ -1023,7 +1023,7 @@
 	quest.519AB815E8B3B7F3.quest_desc: ["В этом моде вместо обычной деревянной миски исользуется эта"]
 	quest.519AB815E8B3B7F3.title: "Миска из шалкера"
 	quest.51BE7096BE4AEEA7.quest_desc: [
-		"Приветствую на сборке &6Techno&r&2Vanilla&r 1.2.0.5. Для обратной связи есть ТГ канал (&l&bhttps://t.me/CreateVoni&r&r) в нём есть много полезных ссылок, а также новости про сборку. &l&aПриятной игры!&r&r"
+		"Приветствую на сборке &6Techno&r&2Vanilla&r 1.2.0.6. Для обратной связи есть ТГ канал (&l&bhttps://t.me/CreateVoni&r&r) в нём есть много полезных ссылок, а также новости про сборку. &l&aПриятной игры!&r&r"
 		""
 		"&6Видны только те квесты, к которым вы готовы по прогрессу&r"
 	]
@@ -1078,6 +1078,16 @@
 	quest.5422EBA22866922D.quest_desc: ["Персональный помощник"]
 	quest.543D65D756325F74.title: "Авто-полив"
 	quest.54C1E9159A99BE23.title: "+Скорость"
+	quest.54F6E9D8DDE74D8B.quest_desc: [
+		"Если Distance Horizont пишет сообщение в чат про G1 Garbage, то это значит что вы используете сборщик мусора G1G, а мод хочет, что бы вы использовали ZGC. Этот сборщик мусора можно включить в настройках Java или с помощью аргументов Java."
+		""
+		"-XX:+UseZGC это включить ZGC"
+		""
+		"-XX:+ZGenerational это использовать ZGC для генерации мира, что собствено и нужно Distance Horizont"
+		""
+		"&6Если вы играете без Distance Horizont, то вам лучше использовать G1 Garbage&r"
+	]
+	quest.54F6E9D8DDE74D8B.title: "Distant Horizons"
 	quest.5510AB64130FCE8C.quest_desc: ["Лифт это штуковина, так что вам потребуется клей"]
 	quest.553D978610D4F1F4.quest_desc: ["Электро печка, верстак и сундук на 260 слотов"]
 	quest.553D978610D4F1F4.title: "3 в 1"
@@ -1149,16 +1159,6 @@
 	quest.5CCC872854556561.quest_desc: ["Неплохо"]
 	quest.5CCE98132BB85D59.quest_desc: ["Наблюдатель, который работает только на поезда"]
 	quest.5CCE98132BB85D59.title: "Наблюдатель поезда"
-	quest.5CDF418127FF89A5.quest_desc: [
-		"Если Distance Horizont пишет сообщение в чат про G1 Garbage, то это значит что вы используете сборщик мусора G1G, а мод хочет, что бы вы использовали ZGC. Этот сборщик мусора можно включить в настройках Java или с помощью аргументов Java."
-		""
-		"-XX:+UseZGC это включить ZGC"
-		""
-		"-XX:+ZGenerational это использовать ZGC для генерации мира, что собствено и нужно Distance Horizont"
-		""
-		"&6Если вы играете без Distance Horizont, то вам лучше использовать G1 Garbage&r"
-	]
-	quest.5CDF418127FF89A5.title: "Distance Horizon"
 	quest.5D47887C226C586B.quest_desc: ["Пригодится в будущем"]
 	quest.5D52A0202044D214.quest_desc: ["Позволяет подключить беспроводные терминалы к МЭ сети. Беспроводные усилители нужны для увеличения радиуса работы."]
 	quest.5DB8D3A2688D365C.quest_desc: ["На него можно падать с большой высоты без получения урона"]
@@ -1549,7 +1549,6 @@
 	quest.7FD8019AA0F2BAA3.quest_desc: ["Бесконечная костная мука"]
 	quest.7FD8019AA0F2BAA3.title: "Я фермер"
 	reward.2621CBF4B8104F46.title: "Команда для починки step height"
-	reward.2F333C298CE31410.title: "Скопировать аргументы"
 	reward.36D46F2334D4A0EB.title: "Ссылка на мой профиль GitHub"
 	reward.39A8C58BDB49EB72.title: "ТКГ CreateAll"
 	reward.596E9CAE0EBC66AD.title: "GitHub c переводами"
@@ -1633,6 +1632,7 @@
 	task.668FA26D0D39219C.title: "Получить Ссылку"
 	task.6811480553431560.title: "Справка"
 	task.6965A870ACC5CF07.title: "Кракен!"
+	task.697062E628FF6F07.title: "Прочитано"
 	task.6AF3FF79EE6EA892.title: "Механическая пила"
 	task.6B9CE63C061A5254.title: "Загадочный Амулет"
 	task.6CAEB22C09DA89E9.title: "Винт"

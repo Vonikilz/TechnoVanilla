@@ -100,4 +100,4 @@ hideRequirementTooltips = false
 #True leaves out the "You lack the skill to ..." chat lines for items, tools and armor. The action bar already shows which skill is needed. Read on the server.
 requirementMessagesInActionBar = false
 #False stops the "Skill configuration updated!" chat line when joining a world or server. Read on the client.
-showConfigSyncMessage = true
+showConfigSyncMessage = false
