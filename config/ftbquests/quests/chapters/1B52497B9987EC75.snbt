@@ -315,7 +315,7 @@
 		{
 			icon: {
 				components: {
-					"ftbquests:icon": "distanthorizons:textures/gui/changelog.png"
+					"ftbquests:icon": "minecraft:biome/windswept_forest"
 				}
 				id: "ftbquests:custom_icon"
 			}

@@ -269,6 +269,7 @@
 			y: 0.0d
 		}
 		{
+			hide_text_until_complete: true
 			hide_until_deps_complete: true
 			id: "09B23E51EFED52BF"
 			rewards: [{

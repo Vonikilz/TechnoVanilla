@@ -15,7 +15,7 @@
 			id: "24A384A75B8FD5D9"
 			tasks: [{
 				id: "5C1698A53E8D664F"
-				item: { count: 1, id: "supplementaries:slingshot" }
+				item: { components: { "ftbquests:missing_item": "supplementaries:slingshot" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -81,7 +81,7 @@
 			id: "4E9DDDD8E4012A7F"
 			tasks: [{
 				id: "30F678A1FE6D7CE1"
-				item: { components: { "supplementaries:charges": 200 }, count: 1, id: "supplementaries:bubble_blower" }
+				item: { components: { "ftbquests:missing_item": "supplementaries:bubble_blower" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -91,7 +91,7 @@
 			id: "7924B7F3C04FF9B3"
 			tasks: [{
 				id: "115F7737122A0039"
-				item: { count: 1, id: "supplementaries:confetti_popper" }
+				item: { components: { "ftbquests:missing_item": "supplementaries:confetti_popper" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -99,18 +99,21 @@
 		}
 		{
 			icon: {
-				id: "supplementaries:cannon"
+				components: {
+					"ftbquests:missing_item": "supplementaries:cannon"
+				}
+				id: "ftbquests:missing_item"
 			}
 			id: "1E88470757AE2563"
 			tasks: [
 				{
 					id: "471011178F8694DA"
-					item: { count: 1, id: "supplementaries:cannon" }
+					item: { components: { "ftbquests:missing_item": "supplementaries:cannon" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 				{
 					id: "3D6D41441495B74B"
-					item: { count: 1, id: "supplementaries:cannonball" }
+					item: { components: { "ftbquests:missing_item": "supplementaries:cannonball" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
@@ -132,7 +135,7 @@
 			id: "3D5AE412B0802EB8"
 			tasks: [{
 				id: "06C43FE6E0C50622"
-				item: { count: 1, id: "supplementaries:bomb" }
+				item: { components: { "ftbquests:missing_item": "supplementaries:bomb" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -142,7 +145,7 @@
 			id: "1B0D9195D4FFB109"
 			tasks: [{
 				id: "13B7929EF8503DFD"
-				item: { count: 1, id: "supplementaries:bomb_blue" }
+				item: { components: { "ftbquests:missing_item": "supplementaries:bomb_blue" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 3.5d
@@ -152,7 +155,7 @@
 			id: "1CC3656B22698A52"
 			tasks: [{
 				id: "0D21AD201536811C"
-				item: { count: 1, id: "supplementaries:rope_arrow" }
+				item: { components: { "ftbquests:missing_item": "supplementaries:rope_arrow" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -1.0d
@@ -192,7 +195,7 @@
 			id: "0E299CA64FC071C5"
 			tasks: [{
 				id: "4FE8FAD8B79B2CB4"
-				item: { count: 1, id: "supplementaries:bamboo_spikes" }
+				item: { components: { "ftbquests:missing_item": "supplementaries:bamboo_spikes" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -1.0d

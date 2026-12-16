@@ -6,10 +6,18 @@ deathSkillReset = false
 HealthBonus = true
 #Toggle the visibility of the tab buttons in the inventory.
 showTabButtons = true
+#True removes the skills screen, its inventory tab and its key, for mods that draw their own. Needs a restart.
+hideSkillScreen = false
+#True hides the Skill Requirements lines in item tooltips and in Jade, for mods that draw their own. Read on the client.
+hideRequirementTooltips = false
+#True leaves out the "You lack the skill to ..." chat lines for items, tools and armor. The action bar already shows which skill is needed. Read on the server.
+requirementMessagesInActionBar = false
+#False stops the "Skill configuration updated!" chat line when joining a world or server. Read on the client.
+showConfigSyncMessage = false
 #Global scaling multiplier for XP costs.
 # Default: 1.0
 # Range: 0.1 ~ 10.0
-xpScalingMultiplier = 2
+xpScalingMultiplier = 1.23456789
 #Maximum level each skill can be upgraded to.
 # Default: 32
 # Range: 2 ~ 100
@@ -23,17 +31,51 @@ enableSkillLeveling = true
 #Enable or disable the skill level-up message.
 enableSkillUpMessage = true
 skillAliases = ["defense=defense"]
+#The registry ID of the attribute to use for the Attack skill.
+attackAttribute = "minecraft:generic.attack_damage"
+#Operation for the Attack skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
+attackOperation = "MULTIPLY_TOTAL"
 # Default: 0.15
 # Range: 0.0 ~ 10.0
 attackDamageBonus = 0.05
+#The registry ID of the attribute to use for the Defense skill.
+defenseAttribute = "minecraft:generic.generic.armor"
+#Operation for the Defense skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
+defenseOperation = "ADDITION"
 # Default: 0.15
 # Range: 0.0 ~ 10.0
-armorBonus = 0.05
+armorBonus = 2.5
+#The registry ID of the attribute to use for the Agility skill.
+agilityAttribute = "l2damagetracker:bow_strength"
+#Operation for the Agility skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
+agilityOperation = "MULTIPLY_TOTAL"
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+"Agility bonus" = 0.05
 #The registry ID of the attribute to use for the Magic skill (e.g. 'modid:spell_power')
 magicAttribute = "l2damagetracker:magic_damage"
+#Operation for the Magic skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
+magicOperation = "MULTIPLY_TOTAL"
+# Default: 0.05
+# Range: 0.0 ~ 10.0
+"Magic Bonus" = 0.05
+#The registry ID of the attribute to use for the Building skill.
+buildingAttribute = "forge:block_reach"
+#Operation for the Building skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
+buildingOperation = "ADDITION"
 # Default: 0.25
 # Range: 0.0 ~ 5.0
-miningSpeedMultiplier = 0.15
+"Building Bonus" = 0.5
+# Default: 0.25
+# Range: 0.0 ~ 5.0
+miningSpeedMultiplier = 0.125
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+"Farming Bonus" = 0.125
+#Bonus XP multiplier per 5 levels of Gathering (e.g., 0.05 = +5% XP per step)
+# Default: 0.05
+# Range: 0.0 ~ 1.0
+"gathering Bonus" = 0.05
 #How many total skill levels are required for each heart gained.
 # Default: 10
 # Range: 1 ~ 100
@@ -48,56 +90,14 @@ healthPerHeart = 2.0
 #New token: ADV=<namespace:path> (player must have completed the advancement)
 #You can include multiple: ADV=minecraft:story/mine_diamond,ADV=minecraft:nether/root
 #Tokens: TOTAL=<n>, OTHER_SKILL=<n>, ADV=<advancement_id>
-skill_level_gates = []
-#The registry ID of the attribute to use for the Attack skill.
-attackAttribute = "minecraft:generic.attack_damage"
-#Operation for the Attack skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
-attackOperation = "MULTIPLY_TOTAL"
-#The registry ID of the attribute to use for the Defense skill.
-defenseAttribute = "minecraft:generic.armor"
-#Operation for the Defense skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
-defenseOperation = "MULTIPLY_TOTAL"
-#The registry ID of the attribute to use for the Agility skill.
-agilityAttribute = "minecraft:generic.movement_speed"
-#Operation for the Agility skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
-agilityOperation = "MULTIPLY_TOTAL"
-# Default: 0.05
-# Range: 0.0 ~ 1.0
-"Agility bonus" = 0.05
-#Operation for the Magic skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
-magicOperation = "MULTIPLY_TOTAL"
-# Default: 0.05
-# Range: 0.0 ~ 10.0
-"Magic Bonus" = 0.05
-#The registry ID of the attribute to use for the Building skill.
-buildingAttribute = "forge:block_reach"
-#Operation for the Building skill perk. Valid: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
-buildingOperation = "ADDITION"
-# Default: 0.25
-# Range: 0.0 ~ 5.0
-"Building Bonus" = 0.15
-# Default: 0.25
-# Range: 0.0 ~ 1.0
-"Farming Bonus" = 0.15
-#Bonus XP multiplier per 5 levels of Gathering (e.g., 0.05 = +5% XP per step)
-# Default: 0.05
-# Range: 0.0 ~ 1.0
-"gathering Bonus" = 0.05
+skill_level_gates = ["ATTACK:4:ADV=minecraft:story/smelt_iron", "MINING:4:ADV=minecraft:story/smelt_iron", "DEFENSE:4:ADV=minecraft:story/smelt_iron", "AGILITY:4:ADV=minecraft:story/smelt_iron", "MAGIC:4:ADV=minecraft:story/smelt_iron", "GATHERING:4:ADV=minecraft:story/smelt_iron", "BUILDING:4:ADV=minecraft:story/smelt_iron", "FARMING:4:ADV=minecraft:story/smelt_iron", "ATTACK:8:ADV=minecraft:story/mine_diamond", "MINING:8:ADV=minecraft:story/mine_diamond", "DEFENSE:8:ADV=minecraft:story/mine_diamond", "AGILITY:8:ADV=minecraft:story/mine_diamond", "MAGIC:8:ADV=minecraft:story/mine_diamond", "GATHERING:8:ADV=minecraft:story/mine_diamond", "BUILDING:8:ADV=minecraft:story/mine_diamond", "FARMING:8:ADV=minecraft:story/mine_diamond", "ATTACK:12:ADV=minecraft:story/enter_the_nether", "MINING:12:ADV=minecraft:story/enter_the_nether", "DEFENSE:12:ADV=minecraft:story/enter_the_nether", "AGILITY:12:ADV=minecraft:story/enter_the_nether", "MAGIC:12:ADV=minecraft:story/enter_the_nether", "GATHERING:12:ADV=minecraft:story/enter_the_nether", "BUILDING:12:ADV=minecraft:story/enter_the_nether", "FARMING:12:ADV=minecraft:story/enter_the_nether", "ATTACK:15:ADV=minecraft:nether/obtain_ancient_debris", "MINING:15:ADV=minecraft:nether/obtain_ancient_debris", "DEFENSE:15:ADV=minecraft:nether/obtain_ancient_debris", "AGILITY:15:ADV=minecraft:nether/obtain_ancient_debris", "MAGIC:15:ADV=minecraft:nether/obtain_ancient_debris", "GATHERING:15:ADV=minecraft:nether/obtain_ancient_debris", "BUILDING:15:ADV=minecraft:nether/obtain_ancient_debris", "FARMING:15:ADV=minecraft:nether/obtain_ancient_debris", "ATTACK:30:ADV=minecraft:end/kill_dragon", "MINING:30:ADV=minecraft:end/kill_dragon", "DEFENSE:30:ADV=minecraft:end/kill_dragon", "AGILITY:30:ADV=minecraft:end/kill_dragon", "MAGIC:30:ADV=minecraft:end/kill_dragon", "GATHERING:30:ADV=minecraft:end/kill_dragon", "BUILDING:30:ADV=minecraft:end/kill_dragon", "FARMING:30:ADV=minecraft:end/kill_dragon", "ATTACK:40:ADV=deeperdarker:main/kill_warden", "MINING:40:ADV=deeperdarker:main/kill_warden", "DEFENSE:40:ADV=deeperdarker:main/kill_warden", "AGILITY:40:ADV=deeperdarker:main/kill_warden", "MAGIC:40:ADV=deeperdarker:main/kill_warden", "GATHERING:40:ADV=deeperdarker:main/kill_warden", "BUILDING:40:ADV=deeperdarker:main/kill_warden", "FARMING:40:ADV=deeperdarker:main/kill_warden", "ATTACK:50:ADV=l2hostility:hostility/ingot", "MINING:50:ADV=l2hostility:hostility/ingot", "DEFENSE:50:ADV=l2hostility:hostility/ingot", "AGILITY:50:ADV=l2hostility:hostility/ingot", "MAGIC:50:ADV=l2hostility:hostility/ingot", "GATHERING:50:ADV=l2hostility:hostility/ingot", "BUILDING:50:ADV=l2hostility:hostility/ingot", "FARMING:50:ADV=l2hostility:hostility/ingot", "ATTACK:60:ADV=l2hostility:hostility/miracle", "MINING:60:ADV=l2hostility:hostility/miracle", "DEFENSE:60:ADV=l2hostility:hostility/miracle", "AGILITY:60:ADV=l2hostility:hostility/miracle", "MAGIC:60:ADV=l2hostility:hostility/miracle", "GATHERING:60:ADV=l2hostility:hostility/miracle", "BUILDING:60:ADV=l2hostility:hostility/miracle", "FARMING:60:ADV=l2hostility:hostility/miracle"]
 #Enable a second skill page for up to 8 additional skills loaded from custom_skills.json.
 enableSecondSkillPage = false
-#Maximum total number of skill levels a player can spend across all skills. Set to -1 for unlimited.
-# Default: -1
-# Range: > -1
-maxTotalSpentLevels = -1
 #Where the built-in/custom page arrows should appear. Valid: TOP, BOTTOM, LEFT, RIGHT.
 subpageNavPosition = "BOTTOM"
 #Toggle the visibility of the built-in/custom subpage titles on the skills screen.
 showSubpageTitles = true
-#True removes the skills screen, its inventory tab and its key, for mods that draw their own. Needs a restart.
-hideSkillScreen = false
-#True hides the Skill Requirements lines in item tooltips and in Jade, for mods that draw their own. Read on the client.
-hideRequirementTooltips = false
-#True leaves out the "You lack the skill to ..." chat lines for items, tools and armor. The action bar already shows which skill is needed. Read on the server.
-requirementMessagesInActionBar = false
-#False stops the "Skill configuration updated!" chat line when joining a world or server. Read on the client.
-showConfigSyncMessage = false
+#Maximum total number of skill levels a player can spend across all skills. Set to -1 for unlimited.
+# Default: -1
+# Range: > -1
+maxTotalSpentLevels = -1
