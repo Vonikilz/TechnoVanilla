@@ -1,6 +1,6 @@
-#Enable Draconic Render Patch.
+#Render transparent block entities using Sodium or Embeddium. Other fixes remain independent.
 enableFix = true
-#Force enableUnknownShaders to true in Iris to ensure Draconic Evolution entity render. This will try to override Iris settings.
+#Allow unknown shaders in Iris for Draconic Evolution rendering.
 enableIrisCompat = true
-#Force ImmediatelyFast runtime hud_batching to false to ensure Draconic Evolution's items can render in hud.
+#Force ImmediatelyFast runtime HUD and screen batching off to ensure Draconic Evolution's items render correctly. Requires a restart.
 enableImmediatelyFastCompat = true

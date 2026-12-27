@@ -1,5 +1,6 @@
 {
   "skillLocks": {
+    "mekanismtools:bronze_paxel": ["attack:16","mining:8","gathering:8"],
     "createcasing:brass_steam_engine": ["building:16"],
     "createcasing:zinc_steam_engine": ["building:16"],
     "createcasing:andesite_steam_engine": ["building:16"],

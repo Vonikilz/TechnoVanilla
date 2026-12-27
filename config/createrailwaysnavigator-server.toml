@@ -23,6 +23,18 @@
 		# Range: -1 ~ 4096
 		max_transfers = 64
 
+		[createrailwaysnavigator_server_config.navigation.prioritized_destination]
+			#[in Ticks]
+			#How long a train waits before it checks again for a route. Higher values may reduce server load on large networks, but trains react later. (Default: 40)
+			# Default: 40
+			# Range: 40 ~ 1200
+			search_interval = 40
+			#[in Ticks]
+			#Adds a random delay to the search interval, so that waiting trains do not search for a route in the same tick. This may improve performance. (Default: 2; Disabled: 0)
+			# Default: 2
+			# Range: 0 ~ 40
+			random_search_offset = 2
+
 	[createrailwaysnavigator_server_config.permissions]
 		#Minimum permission level required to edit the global navigator settings. 0 allows everyone to edit these settings, -1 disables editing for everyone (including admins). (Default: 0)
 		# Default: 0

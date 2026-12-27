@@ -489,10 +489,10 @@
 		regenerationSpeed = 10
 		# Default: 1
 		# Range: 0 ~ 8
-		lootingBonusAlt = 8
+		lootingBonusAlt = 5
 		# Default: 1
 		# Range: 0 ~ 8
-		fortuneBonusAlt = 8
+		fortuneBonusAlt = 5
 		enableSpecialDrops = true
 		uniqueLegacy = true
 
@@ -544,13 +544,13 @@
 	enableInsomnia = true
 	# Default: 1
 	# Range: 0 ~ 10
-	lootingBonus = 10
+	lootingBonus = 5
 	# Default: 1
 	# Range: 0 ~ 10
-	fortuneBonus = 10
+	fortuneBonus = 5
 	# Default: 300
 	# Range: 0 ~ 1000
-	experienceBonus = 1000
+	experienceBonus = 500
 	# Default: 10
 	# Range: 0 ~ 30
 	enchantingBonus = 30
@@ -566,4 +566,4 @@
 	enableEnderRing = true
 	uniqueLegacy = true
 	giveStarterGear = true
-	immediatelyCurseBoost = false
+	immediatelyCurseBoost = true
